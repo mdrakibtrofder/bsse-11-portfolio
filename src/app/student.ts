@@ -1,10 +1,22 @@
+export type TimelineType = 'study' | 'work';
+
+export class TimelineItem {
+  year = '';
+  title = '';
+  place = '';
+  description = '';
+  type: TimelineType = 'study';
+  current = false;
+}
+
 export class Student {
-    // roll:string="";
-    name:string="";
-    email:string="";
-    password:string="";
-    // facebook:string="";
-    // github:string="";
-    // linkedin:string="";
-    cpassword:string="";
+  roll = '';
+  name = '';
+  image = '';
+  tagline = '';
+  institution = '';
+  facebook = '';
+  github = '';
+  linkedin = '';
+  timeline: TimelineItem[] = [];
 }

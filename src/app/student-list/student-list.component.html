@@ -1,55 +1,194 @@
-<div class="heading">
-    <h1>BSSE 11th Batch</h1>
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">11</span>
+      <span class="brand-text">BSSE <b>11</b><em>Portfolio</em></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#students">Students</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#students">Explore</a>
+    </nav>
   </div>
-  
-  
-  
-  <div class="list-container">
-    <div class="vid-list" *ngFor="let file of [].constructor(36); let r = index">
-      <img *ngIf="r<=8" src="assets/bsse11img/bsse110{{r+1}}.jpg" class="profileImage" alt="Profile Image" />
-      <img *ngIf="r>8" src="assets/bsse11img/bsse11{{r+1}}.jpg" class="profileImage" alt="Profile Image" />
-      <h5 *ngIf="r<=8" class="bg-success text-white text-center p-1 m-2">bsse110{{r+1}}</h5 >
-      <h5  *ngIf="r>8" class="bg-success  text-white text-center p-1 m-2">bsse11{{r+1}}</h5 >
-      <p class="p-1 m-2 text-center">Student No:{{r+2}}</p>
-  
-      <div class="d-inline-flex p-2">
-        &nbsp;  &nbsp; &nbsp;
-      <button type="button" class="btn btn-primary" (click)="redirectToFacebook(r)">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook"
-          viewBox="0 0 16 16">
-          <path
-            d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z">
-          </path>
-        </svg>
-  
-      </button>   &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
-  
-      <button type="button" class="btn btn-secondary" (click)="redirectToGitHub(r)">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-github"
-          viewBox="0 0 16 16">
-          <path
-            d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z">
-          </path>
-        </svg>
-  
-      </button>  &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;
-  
-      <button type="button" class="btn btn-primary" (click)="redirectToLinkedIn(r)">
-        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin"
-          viewBox="0 0 16 16">
-          <path
-            d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z">
-          </path>
-        </svg>
-  
-      </button>   
-  
-    </div>
-  
-      <div class="flex-div">
-        <div class="vid-info">
-        </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="hero-orb hero-orb--a"></div>
+  <div class="hero-orb hero-orb--b"></div>
+  <div class="hero-inner">
+    <span class="pill">Institute of Information Technology &middot; University of Dhaka</span>
+    <h1>Meet the <span class="grad-text">BSSE&nbsp;11</span> batch</h1>
+    <p class="hero-sub">
+      A class of software engineers. Browse every profile, explore their journey
+      with a personal timeline, and connect through social links.
+    </p>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <b>{{ students.length }}</b>
+        <span>Students</span>
+      </div>
+      <div class="stat">
+        <b>11</b>
+        <span>Batch</span>
+      </div>
+      <div class="stat">
+        <b>BSSE</b>
+        <span>Program</span>
       </div>
     </div>
+
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21 21l-4.35-4.35M17 10.5A6.5 6.5 0 1 1 4 10.5a6.5 6.5 0 0 1 13 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input
+        #searchInput
+        type="search"
+        placeholder="Search by name, roll number or role…"
+        (input)="applyFilter(searchInput.value)"
+        aria-label="Search students"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- ============ STUDENTS ============ -->
+<section class="students" id="students">
+  <div class="section-head">
+    <div>
+      <span class="eyebrow">The batch</span>
+      <h2>Student profiles</h2>
+    </div>
+    <span class="count">{{ filtered.length }} of {{ students.length }}</span>
   </div>
 
+  <div class="grid">
+    <article class="card" *ngFor="let s of filtered; trackBy: trackByRoll">
+      <div class="card-photo">
+        <img [src]="s.image" [alt]="s.name" loading="lazy" />
+        <span class="roll-badge">BSSE {{ s.roll }}</span>
+      </div>
+
+      <div class="card-body">
+        <h3 class="card-name">{{ s.name }}</h3>
+        <p class="card-tagline">{{ s.tagline }}</p>
+        <p class="card-inst">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3 2 8l10 5 10-5-10-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M5 10.5V16c0 1.6 3.1 3 7 3s7-1.4 7-3v-5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+          {{ s.institution }}
+        </p>
+
+        <div class="card-actions">
+          <button type="button" class="btn-timeline" (click)="open(s)">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/>
+            </svg>
+            Timeline
+          </button>
+
+          <div class="socials">
+            <a
+              *ngIf="s.facebook"
+              class="social social--fb"
+              [href]="facebookUrl(s)"
+              target="_blank"
+              rel="noopener"
+              [attr.aria-label]="s.name + ' on Facebook'"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.5V7c0-.8.2-1.2 1.3-1.2H17V3h-2.6C11.8 3 11 4.6 11 6.7V8.5H9V12h2v9h3v-9h2.3l.4-3.5H14z"/></svg>
+            </a>
+            <a
+              *ngIf="s.github"
+              class="social social--gh"
+              [href]="githubUrl(s)"
+              target="_blank"
+              rel="noopener"
+              [attr.aria-label]="s.name + ' on GitHub'"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.4-3.4-1.4-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.7.3-1.1.6-1.4-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.7 1a9.4 9.4 0 0 1 5 0c1.9-1.3 2.7-1 2.7-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.4 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 22 12c0-5.5-4.5-10-10-10z"/></svg>
+            </a>
+            <a
+              *ngIf="s.linkedin"
+              class="social social--li"
+              [href]="linkedinUrl(s)"
+              target="_blank"
+              rel="noopener"
+              [attr.aria-label]="s.name + ' on LinkedIn'"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.3c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21h-4z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <p class="empty" *ngIf="filtered.length === 0">
+    No students match “{{ query }}”.
+  </p>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about-card">
+    <span class="eyebrow">About this project</span>
+    <h2>BSSE-11 batch portfolio</h2>
+    <p>
+      A tribute to the 11th batch of the B.Sc. in Software Engineering program at the
+      Institute of Information Technology, University of Dhaka. Each card opens a
+      personal timeline showing education and career milestones.
+    </p>
+    <p class="note">
+      Tip: timeline details are placeholders — update them in
+      <code>src/app/student.service.ts</code>.
+    </p>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>BSSE 11 &middot; Institute of Information Technology, University of Dhaka</span>
+  <span>&copy; {{ year }}</span>
+</footer>
+
+<!-- ============ TIMELINE MODAL ============ -->
+<div class="modal-backdrop" *ngIf="selected as s" (click)="close()">
+  <div class="modal" (click)="$event.stopPropagation()">
+    <button type="button" class="modal-close" (click)="close()" aria-label="Close">&times;</button>
+
+    <div class="modal-head">
+      <img class="modal-avatar" [src]="s.image" [alt]="s.name" />
+      <div class="modal-id">
+        <span class="roll-badge roll-badge--light">BSSE {{ s.roll }}</span>
+        <h3>{{ s.name }}</h3>
+        <p>{{ s.tagline }}</p>
+      </div>
+    </div>
+
+    <ol class="timeline">
+      <li
+        class="tl-item"
+        *ngFor="let t of s.timeline"
+        [class.is-current]="t.current"
+        [class.is-work]="t.type === 'work'"
+      >
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <div class="tl-top">
+            <span class="tl-year">{{ t.year }}</span>
+            <span class="tl-tag" *ngIf="t.current">Now</span>
+            <span class="tl-type" *ngIf="!t.current">{{ t.type === 'work' ? 'Work' : 'Study' }}</span>
+          </div>
+          <h4 class="tl-title">{{ t.title }}</h4>
+          <p class="tl-place">{{ t.place }}</p>
+          <p class="tl-desc">{{ t.description }}</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</div>
